@@ -23,7 +23,7 @@ If these tools have been useful to you, you're welcome to buy me a coffee.
 
 Every contribution helps keep these projects moving. **144 supporter entries** · Records through 2026-12-01 09:06 (UTC+08:00)
 
-![Supporter names grouped by appreciation color](assets/supporters-en.svg)
+![Supporter names grouped by appreciation color](assets/supporters-en.svg?v=2026120101)
 
 Names are separated by spaces. Name colors reflect cumulative contributions as a gesture of thanks; payment amounts and avatars are not published. [View the data used by the app](supporters.json).
 
