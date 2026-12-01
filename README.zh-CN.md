@@ -2,6 +2,8 @@
 
 [简体中文赞赏页](README.md) · [English support page](README.en.md)
 
+[名单维护说明与 Codex 技能](docs/SUPPORTER-MAINTENANCE.md)
+
 ## 感谢每一份支持
 
 每一份支持，都在帮助这些小工具继续前进。**144 个展示条目** · 记录截止 2026-12-01 09:06（北京时间）

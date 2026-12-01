@@ -19,6 +19,8 @@ If these tools have been useful to you, you're welcome to buy me a coffee.
 
 [Back to my GitHub profile](https://github.com/xmz28)
 
+[Maintaining the supporter list and Codex skill](docs/SUPPORTER-MAINTENANCE.md)
+
 ## Thank you for your support
 
 Every contribution helps keep these projects moving. **144 supporter entries** · Records through 2026-12-01 09:06 (UTC+08:00)
