@@ -12,7 +12,7 @@
 
    ```sh
    python3 scripts/render_supporters.py
-   python3 skills/xmz-supporter-list/scripts/validate_supporters.py --repo .
+   python3 /path/to/codex-playbook/skills/xmz-supporter-list/scripts/validate_supporters.py --repo .
    ```
 
 6. 同步指定 App 的内置 JSON，再检查本地版本与云端候选名单一致。名单更新本身不要求修改 App 版本或发布安装包。
@@ -29,7 +29,7 @@ README 中的两种语言名单图片都必须使用 `assets/supporters-zh.svg?v
 验证器只读取输入，不修改或上传文件。可额外核对 App 内置名单及私有状态：
 
 ```sh
-python3 skills/xmz-supporter-list/scripts/validate_supporters.py \
+python3 /path/to/codex-playbook/skills/xmz-supporter-list/scripts/validate_supporters.py \
   --repo /path/to/support \
   --app-json /path/to/project/App/Support/supporters.json \
   --status /path/to/project/.local/SupportLedger/status.json
@@ -39,6 +39,8 @@ python3 skills/xmz-supporter-list/scripts/validate_supporters.py \
 
 ## Codex 专用技能
 
-[技能说明](../skills/xmz-supporter-list/SKILL.md)随仓库维护，可将 `skills/xmz-supporter-list` 文件夹安装到本机 Codex 的技能目录。之后可直接说“用 xmz-supporter-list 更新赞赏名单”，并提供新增截图。
+[技能说明](https://github.com/xmz28/codex-playbook/blob/main/skills/xmz-supporter-list/SKILL.md)在 codex-playbook 统一维护，可将 codex-playbook 中的 `skills/xmz-supporter-list` 文件夹安装到本机 Codex 的技能目录。之后可直接说“用 xmz-supporter-list 更新赞赏名单”，并提供新增截图。
 
 这个公开仓库不保存私有账本；换电脑时需要另外、安全地迁移原有账本。只有公开 JSON 时，不能恢复历史金额或猜测累计关系。
+
+名单更新时同步 CarWithin 的 `App/Support/supporters.json`。后续打包只验证该文件正确进入最终安装包，不重复对账，也不强制再次从 GitHub 下载。
