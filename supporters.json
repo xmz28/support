@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "revision": 2026120101,
-  "updated_at": "2026-12-01",
+  "revision": 2026120301,
+  "updated_at": "2026-12-03",
   "supporters": [
     {
       "id": "s0001",
@@ -722,6 +722,196 @@
       "id": "s0179",
       "name": "Clerc.H",
       "color": "standard"
+    },
+    {
+      "id": "s0180",
+      "name": "**伟",
+      "color": "standard"
+    },
+    {
+      "id": "s0183",
+      "name": "**倩",
+      "color": "purple"
+    },
+    {
+      "id": "s0184",
+      "name": "**飞",
+      "color": "purple"
+    },
+    {
+      "id": "s0186",
+      "name": "**祥",
+      "color": "purple"
+    },
+    {
+      "id": "s0187",
+      "name": "**翔",
+      "color": "standard"
+    },
+    {
+      "id": "s0188",
+      "name": "*喆",
+      "color": "standard"
+    },
+    {
+      "id": "s0189",
+      "name": "*豪",
+      "color": "green"
+    },
+    {
+      "id": "s0190",
+      "name": "**恒",
+      "color": "blue"
+    },
+    {
+      "id": "s0191",
+      "name": "**伟",
+      "color": "standard"
+    },
+    {
+      "id": "s0192",
+      "name": "**图",
+      "color": "gold"
+    },
+    {
+      "id": "s0193",
+      "name": "*康",
+      "color": "green"
+    },
+    {
+      "id": "s0194",
+      "name": "*佩",
+      "color": "green"
+    },
+    {
+      "id": "s0195",
+      "name": "**铨",
+      "color": "standard"
+    },
+    {
+      "id": "s0196",
+      "name": "**昊",
+      "color": "blue"
+    },
+    {
+      "id": "s0197",
+      "name": "**清",
+      "color": "blue"
+    },
+    {
+      "id": "s0198",
+      "name": "**熙",
+      "color": "standard"
+    },
+    {
+      "id": "s0200",
+      "name": "**宁",
+      "color": "gold"
+    },
+    {
+      "id": "s0201",
+      "name": "**荣",
+      "color": "gold"
+    },
+    {
+      "id": "s0202",
+      "name": "*岩",
+      "color": "purple"
+    },
+    {
+      "id": "s0203",
+      "name": "**志",
+      "color": "green"
+    },
+    {
+      "id": "s0204",
+      "name": "**城",
+      "color": "standard"
+    },
+    {
+      "id": "s0206",
+      "name": "**民",
+      "color": "standard"
+    },
+    {
+      "id": "s0207",
+      "name": "**熙",
+      "color": "standard"
+    },
+    {
+      "id": "s0208",
+      "name": "**翔",
+      "color": "green"
+    },
+    {
+      "id": "s0209",
+      "name": "**锴",
+      "color": "green"
+    },
+    {
+      "id": "s0210",
+      "name": "*鑫",
+      "color": "standard"
+    },
+    {
+      "id": "s0211",
+      "name": "**坤",
+      "color": "green"
+    },
+    {
+      "id": "s0212",
+      "name": "**鹏",
+      "color": "standard"
+    },
+    {
+      "id": "s0213",
+      "name": "**桐",
+      "color": "gold"
+    },
+    {
+      "id": "s0214",
+      "name": "**瑜",
+      "color": "standard"
+    },
+    {
+      "id": "s0215",
+      "name": "*杰",
+      "color": "standard"
+    },
+    {
+      "id": "s0216",
+      "name": "*通",
+      "color": "green"
+    },
+    {
+      "id": "s0217",
+      "name": "**涛",
+      "color": "green"
+    },
+    {
+      "id": "s0219",
+      "name": "**全",
+      "color": "green"
+    },
+    {
+      "id": "s0220",
+      "name": "涂超",
+      "color": "blue"
+    },
+    {
+      "id": "s0221",
+      "name": "九号",
+      "color": "green"
+    },
+    {
+      "id": "s0222",
+      "name": "SKR.TIGER",
+      "color": "green"
+    },
+    {
+      "id": "s0223",
+      "name": "海的蓝",
+      "color": "standard"
     }
   ],
   "contributors": [
@@ -750,5 +940,5 @@
       "github": "SDDW007"
     }
   ],
-  "updated_through": "2026-12-01T09:06:00+08:00"
+  "updated_through": "2026-12-03T09:44:00+08:00"
 }
