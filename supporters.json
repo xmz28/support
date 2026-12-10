@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "revision": 2026121001,
+  "revision": 2026121002,
   "updated_at": "2026-12-10",
   "supporters": [
     {
@@ -1370,5 +1370,12 @@
       "github": "SDDW007"
     }
   ],
-  "updated_through": "2026-12-10T16:15:00+08:00"
+  "updated_through": "2026-12-10T16:15:00+08:00",
+  "ember_supporter_ids": [
+    "s0173",
+    "s0200",
+    "s0291",
+    "s0295",
+    "s0299"
+  ]
 }

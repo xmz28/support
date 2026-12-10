@@ -25,16 +25,20 @@ If these tools have been useful to you, you're welcome to buy me a coffee.
 
 Every contribution helps keep these projects moving. **268 supporter entries** · Records through 2026-12-10 16:15 (UTC+08:00)
 
-![Supporter names grouped by appreciation color](assets/supporters-en.svg?v=2026121001)
+![Supporter names grouped by appreciation color](assets/supporters-en.svg?v=2026121002)
 
 Names are separated by spaces. Name colors reflect cumulative contributions as a gesture of thanks; payment amounts and avatars are not published. [View the data used by the app](supporters.json).
 
 <details>
 <summary>Searchable text list</summary>
 
+**Ember**
+
+\*\*亮　\*\*宁　Radioactive 🔫　\*戈　\*洋
+
 **Gold**
 
-\*\*芳　\*凡　带你去看海　Romeo　\*鑫　\*\*特　\*\*亮　\*\*图　\*\*宁　\*\*荣　\*\*桐　\*\*贤　\*昱　\*\*平　\*\*宬　\*\*羽　\*\*生　陈　Radioactive 🔫　\*戈　\*洋　傻傻等花开　VacuumTrack
+\*\*芳　\*凡　带你去看海　Romeo　\*鑫　\*\*特　\*\*图　\*\*荣　\*\*桐　\*\*贤　\*昱　\*\*平　\*\*宬　\*\*羽　\*\*生　陈　傻傻等花开　VacuumTrack
 
 **Purple**
 
